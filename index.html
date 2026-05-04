@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Kunal</title>
+    <link rel="stylesheet" href="main.css">
+
+    <!-- Font Awesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" >
+
+   
+    
+    <link rel="shortcut icon" href="apple-touch-icon.png" type="image/x-icon">
+    
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- CSS for Neon Cursor Effect -->
+    <style>
+        /* Neon cursor effect */
+        /* .cursor-glow {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #6952ff;
+            pointer-events: none;
+            z-index: 9999;
+            box-shadow: 0 0 8px #6852FF, 0 0 15px #6852FF, 0 0 30px #6852FF;
+        } */
+        .glow-effect {
+    box-shadow: 
+        0 0 8px rgba(104, 82, 255, 0.5),
+        0 0 20px rgba(104, 82, 255, 0.4),
+        0 0 35px rgba(104, 82, 255, 0.3);
+        
+    transition: all 0.3s ease;
+}
+
+.glow-effect:hover {
+    box-shadow: 
+        0 0 12px rgba(255, 255, 255, 0.2),
+        0 0 30px rgba(104, 82, 255, 0.7),
+        0 0 60px rgba(104, 82, 255, 0.5),
+        0 0 90px rgba(104, 82, 255, 0.3);
+}
+         /* Card Tilt Effect */
+        .tilt-effect {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tilt-effect:hover {
+            transform: rotateY(8deg) rotateX(9deg);
+            box-shadow: 0 10px 20px rgba(104, 82, 255, 0.5), 0 10px 30px rgba(104, 82, 255, 0.3);
+        }
+    
+
+    </style>
+</head>
+<body class="bg-black bg-gray-200 text-black text-black border-gray-800 text-white font-sans">
+    
+    <!-- Navbar -->
+    <nav class="container w-9/12 mx-auto mt-4 p-6 flex justify-between items-center">
+        <h1 class="text-2xl font-semibold text-gray-500">@Kunal</h1>
+        <ul class="hidden md:flex space-x-8 text-gray-600">
+            <li><a href="#home" class="hover:text-white">Home</a></li>
+            <li><a href="#edu" class="hover:text-white">Education</a></li>
+            <li><a href="#skills" class="hover:text-white">Skills</a></li>
+            <li><a href="#projects" class="hover:text-white">Projects</a></li>
+            <li><a href="#about" class="hover:text-white">About Me</a></li>
+            <li><a href="#contact-txt" class="hover:text-white">Contact Me</a></li>
+            <li><button class="text-xl">🌙</button></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="container mx-auto flex text-gray-500 flex-col md:flex-row items-center justify-center mt-14 p-6 md:space-x-16 space-y-10 md:space-y-0">
+        
+        <!-- Social Icons and Text -->
+        <div class="flex flex-col items-start space-y-8 ">
+            <!-- Hero Text -->
+            <div class="space-y-4">
+                <p class="text-gray-400">Hi, I am</p>
+                <h2 class="text-6xl font-bold">Kunal Chavan</h2>
+                <h3>Cyber Security / Gen AI Engineer </h3>
+                <p class="text-gray-600 max-w-xs">Currently working at TCS on Security Operations (SOC), while actively building expertise in Gen AI, offensive security, and cloud security.</p>
+                <a href="#contact-txt" class="inline-block bg-[#6852FF] hover:bg-[#5A47CC] text-white px-6 py-3 mt-4 rounded-lg text-lg font-semibold">Contact Me</a>
+            </div>
+
+            <!-- Scroll Down -->
+            <div class="mt-16">
+                <a href="#edu"><p  class="text-[#6852FF] text-sm">Scroll Down <span>↓</span></p></a>
+            </div>
+        </div>
+
+        <!-- Profile Image -->
+        <div class="flex justify-center  mx-auto md:w-1/2">
+            <div class="rounded-full bg-[#6852FF] p-0 flex items-center justify-center w-64 h-64 md:w-80 md:h-80 glow-effect">
+                <img src="kunal.jpg" alt="Animesh Profile" class="rounded-full w-full h-full object-cover" />
+            </div>
+        </div>
+        
+        
+        
+    </section>
+
+        <!-- Experience Section -->
+<section id="experience" class="container w-9/12 mx-auto mt-32 py-20 text-white">
+
+    <!-- Heading -->
+    <div class="text-center mb-14">
+        <h2 class="text-4xl font-bold text-[#6852FF]">Experience</h2>
+        <p class="text-gray-500 mt-3">
+            My professional journey in Security Operations, Gen AI, and enterprise tools.
+        </p>
+    </div>
+
+    <!-- Experience Cards -->
+    <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- TCS Experience -->
+        <div class="bg-gray-200 border border-gray-800 rounded-2xl p-8 hover:border-[#6852FF] transition duration-300 shadow-lg">
+            
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-2xl font-semibold text-[#6852FF] ">
+                    Tata Consultancy Services
+                </h3>
+                <span class="text-sm bg-[#6852FF] px-4 py-1 rounded-full">
+                    Current
+                </span>
+            </div>
+
+            <h4 class="text-lg text-gray-600 mb-3">
+                Security Operations / Gen AI Engineer
+            </h4>
+
+            <p class="text-gray-600 mb-4">
+                Working on enterprise security systems and automation projects while gaining
+                real-world experience in SOC operations and AI implementation.
+            </p>
+
+            <ul class="space-y-3 text-gray-600">
+                <li>✔ Worked in Security Operations Center (SOC)</li>
+                <li>✔ Protected enterprise applications from security threats</li>
+                <li>✔ Worked with BMC Helix platform & workflow automation</li>
+                <li>✔ Built automation tools using Gen AI technologies</li>
+                <li>✔ Supported incident monitoring & security analysis</li>
+            </ul>
+        </div>
+
+        <!-- Freelance / Learning Experience -->
+        <div class="bg-gray-200 border border-gray-800 rounded-2xl p-8 hover:border-[#6852FF] transition duration-300 shadow-lg">
+            
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-2xl font-semibold text-white text-[#6852FF]">
+                    Personal Projects
+                </h3>
+                <span class="text-sm bg-[#6852FF] px-4 py-1 rounded-full">
+                    Ongoing
+                </span>
+            </div>
+
+            <h4 class="text-lg text-gray-500 mb-3">
+                Cyber Security & Gen AI Projects
+            </h4>
+
+            <p class="text-gray-500 mb-4">
+                Building hands-on projects to strengthen practical knowledge in offensive security,
+                AI engineering, and cloud technologies.
+            </p>
+
+            <ul class="space-y-3 text-gray-500">
+                <li>✔ Developed AI automation tools</li>
+                <li>✔ Built portfolio & web projects</li>
+                <li>✔ Practicing ethical hacking labs</li>
+                <li>✔ Learning cloud security concepts</li>
+                <li>✔ Working toward offensive security expertise</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+        <!-- Skills Section -->
+<section id="skills" class="container mx-auto mt-20 p-6">
+    
+    <!-- Heading -->
+    <h2 class="text-4xl font-semibold text-center mb-12 text-[#6852FF]">
+        My Skills
+    </h2>
+
+    <!-- Skills Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 bg-gray-200">
+
+        <!-- Cyber Security -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg h-64">
+            <div class="flex items-center mb-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" 
+                     class="w-12 h-12 mr-3 rounded-full" alt="">
+                <h3 class="text-2xl font-semibold text-[#6852FF]">
+                    Cyber Security
+                </h3>
+            </div>
+
+            <p class="text-gray-600 mb-4">
+                Skilled in Ethical Hacking, Web Application Penetration Testing,
+                Bug Bounty, Vulnerability Assessment, System Hacking and Security Testing.
+            </p>
+
+            
+        </div>
+
+
+        <!-- SOC / Security Operations -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg h-64">
+            <div class="flex items-center mb-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/3523/3523887.png" 
+                     class="w-12 h-12 mr-3 rounded-full" alt="">
+                <h3 class="text-2xl font-semibold text-[#6852FF]">
+                    SOC Operations
+                </h3>
+            </div>
+
+            <p class="text-gray-600 mb-4">
+                Working at TCS in Security Operations involving monitoring,
+                incident handling, threat analysis, SIEM tools and security workflows.
+            </p>
+
+        
+        </div>
+
+
+        <!-- Gen AI -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg h-64">
+            <div class="flex items-center mb-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/2103/2103832.png" 
+                     class="w-12 h-12 mr-3 rounded-full" alt="">
+                <h3 class="text-2xl font-semibold text-[#6852FF]">
+                    Generative AI
+                </h3>
+            </div>
+
+            <p class="text-gray-600 mb-4">
+                Building AI automation tools using LLMs, prompt engineering,
+                workflow automation and GenAI-powered business solutions.
+            </p>
+
+           
+        </div>
+
+
+        <!-- Cloud Security -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg h-64">
+            <div class="flex items-center mb-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/4149/4149673.png" 
+                     class="w-12 h-12 mr-3 rounded-full" alt="">
+                <h3 class="text-2xl font-semibold text-[#6852FF]">
+                    Cloud Security
+                </h3>
+            </div>
+
+            <p class="text-gray-600 mb-4">
+                Learning AWS cloud infrastructure security,
+                IAM policies, cloud architecture and securing cloud applications.
+            </p>
+
+            
+        </div>
+
+
+        <!-- Programming -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg h-64">
+            <div class="flex items-center mb-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/6062/6062646.png" 
+                     class="w-12 h-12 mr-3 rounded-full" alt="">
+                <h3 class="text-2xl font-semibold text-[#6852FF]">
+                    Programming
+                </h3>
+            </div>
+
+            <p class="text-gray-600 mb-4">
+                Strong understanding of Java, Python, SQL,
+                Data Structures & Algorithms and backend fundamentals.
+            </p>
+
+            
+        </div>
+
+
+        <!-- Linux -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg h-64">
+            <div class="flex items-center mb-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/6124/6124995.png" 
+                     class="w-12 h-12 mr-3 rounded-full" alt="">
+                <h3 class="text-2xl font-semibold text-[#6852FF]">
+                    Linux & Networking
+                </h3>
+            </div>
+
+            <p class="text-gray-600 mb-4">
+                Strong command over Linux systems,
+                networking fundamentals, Bash commands and security tooling.
+            </p>
+
+            
+        </div>
+
+    </div>
+</section>
+
+       <!-- Projects Section -->
+<section id="projects" class="container mx-auto mt-20 p-6">
+    
+    <!-- Section Heading -->
+    <h2 class="text-4xl font-semibold text-center mb-12 text-[#6852FF]">
+        Projects
+    </h2>
+
+    <!-- Project Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Project 1 -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-2xl font-bold text-[#6852FF] mb-4">
+                AIDARE
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Built an AI-powered cybersecurity assistant that helps automate 
+                security workflows, analyze threats, and provide intelligent 
+                recommendations for security teams.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Python</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">AI</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Cyber Security</span>
+            </div>
+
+            <a href="#" class="text-[#6852FF] font-semibold hover:underline">
+                View Project →
+            </a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-2xl font-bold text-[#6852FF] mb-4">
+                Payload Generator
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Developed a custom payload generation tool for ethical hacking 
+                practice that creates testing payloads for web security assessments 
+                and penetration testing labs.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Python</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Security</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Automation</span>
+            </div>
+
+            <a href="#" class="text-[#6852FF] font-semibold hover:underline">
+                View Project →
+            </a>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-2xl font-bold text-[#6852FF] mb-4">
+                Gen AI Automation Tool
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Created AI-based automation tools that streamline repetitive tasks 
+                using LLMs, APIs, and workflow automation for business operations.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Gen AI</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Automation</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">APIs</span>
+            </div>
+
+            <a href="#" class="text-[#6852FF] font-semibold hover:underline">
+                View Project →
+            </a>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-2xl font-bold text-[#6852FF] mb-4">
+                Java Console Applications
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Developed multiple Java-based console applications focused on 
+                object-oriented programming concepts, logic building, and 
+                real-world problem solving.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Java</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">OOP</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">DSA</span>
+            </div>
+
+            <a href="#" class="text-[#6852FF] font-semibold hover:underline">
+                View Project →
+            </a>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-2xl font-bold text-[#6852FF] mb-4">
+                Personal Portfolio Website
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Designed and developed a fully responsive personal portfolio website 
+                using modern UI principles, Tailwind CSS, and interactive animations.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">HTML</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">CSS</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Tailwind</span>
+            </div>
+
+            <a href="#" class="text-[#6852FF] font-semibold hover:underline">
+                View Project →
+            </a>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="bg-gray-200 p-8 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-2xl font-bold text-[#6852FF] mb-4">
+                SOC Security Automation
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Worked on automation concepts related to SOC workflows, threat handling,
+                and security process optimization while working in enterprise environment.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">SOC</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Security</span>
+                <span class="bg-black text-white px-3 py-1 rounded-full text-sm">Automation</span>
+            </div>
+
+            <a href="#" class="text-[#6852FF] font-semibold hover:underline">
+                View Project →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Certifications Section -->
+<section id="certifications" class="container mx-auto mt-20 p-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-[#6852FF]">
+            Certifications
+        </h2>
+        <p class="text-gray-500 mt-3">
+            Courses and certifications that strengthened my skills in development, AI, cloud, and cybersecurity.
+        </p>
+    </div>
+
+    <!-- Certification Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+         <!-- Certification 7 -->
+        <div class="bg-gray-200 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-xl font-semibold text-[#6852FF] mb-2">
+                CompTIA Network+ (N10-009)
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Udemy | 2025
+            </p>
+
+            <a href="#" target="_blank"
+               class="inline-block bg-[#6852FF] text-white px-4 py-2 rounded-lg hover:bg-[#5A47CC]">
+                View Certificate
+            </a>
+        </div>
+
+        
+        <!-- Certification 2 -->
+        <div class="bg-gray-200 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-xl font-semibold text-[#6852FF] mb-2">
+                Java Full Stack Developer
+            </h3>
+            <p class="text-gray-600 mb-4">
+                SEED Institute of Technology | 2024
+            </p>
+
+            <a href="#" target="_blank"
+               class="inline-block bg-[#6852FF] text-white px-4 py-2 rounded-lg hover:bg-[#5A47CC]">
+                View Certificate
+            </a>
+        </div>
+
+        <!-- Certification 3 -->
+        <div class="bg-gray-200 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-xl font-semibold text-[#6852FF] mb-2">
+                AI Engineer Bootcamp
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Udemy | 2025
+            </p>
+
+            <a href="#" target="_blank"
+               class="inline-block bg-[#6852FF] text-white px-4 py-2 rounded-lg hover:bg-[#5A47CC]">
+                View Certificate
+            </a>
+        </div>
+
+        <!-- Certification 4 -->
+        <div class="bg-gray-200 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-xl font-semibold text-[#6852FF] mb-2">
+                GCP Associate Cloud Engineer
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Udemy | 2025
+            </p>
+
+            <a href="#" target="_blank"
+               class="inline-block bg-[#6852FF] text-white px-4 py-2 rounded-lg hover:bg-[#5A47CC]">
+                View Certificate
+            </a>
+        </div>
+
+        <!-- Certification 5 -->
+        <div class="bg-gray-200 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-xl font-semibold text-[#6852FF] mb-2">
+                Python Pro Bootcamp
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Udemy | 2025
+            </p>
+
+            <a href="#" target="_blank"
+               class="inline-block bg-[#6852FF] text-white px-4 py-2 rounded-lg hover:bg-[#5A47CC]">
+                View Certificate
+            </a>
+        </div>
+
+        <!-- Certification 6 -->
+        <div class="bg-gray-200 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-xl font-semibold text-[#6852FF] mb-2">
+                Complete Cyber Security Course
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Udemy | 2025
+            </p>
+
+            <a href="#" target="_blank"
+               class="inline-block bg-[#6852FF] text-white px-4 py-2 rounded-lg hover:bg-[#5A47CC]">
+                View Certificate
+            </a>
+        </div>
+
+        <!-- Certification 1 -->
+        <div class="bg-gray-200 p-6 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+            <h3 class="text-xl font-semibold text-[#6852FF] mb-2">
+                UI/UX Designer
+            </h3>
+            <p class="text-gray-600 mb-4">
+                Bartakke Institute | 2023
+            </p>
+
+            <a href="#" target="_blank"
+               class="inline-block bg-[#6852FF] text-white px-4 py-2 rounded-lg hover:bg-[#5A47CC]">
+                View Certificate
+            </a>
+        </div>
+
+    
+
+    </div>
+</section>
+
+        <!-- Contact Section -->
+<section id="contact-txt" class="container mx-auto mt-20 p-6 mb-20">
+
+    <!-- Heading -->
+    <h2 class="text-4xl font-semibold text-center text-[#6852FF] mb-12">
+        Contact Me
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+        <!-- Left Side Contact Info -->
+        <div class="space-y-6">
+            <h3 class="text-3xl font-bold text-gray-500">
+                Let's Work Together 🚀
+            </h3>
+
+            <p class="text-gray-500 leading-relaxed">
+                Interested in Cyber Security, Gen AI, automation projects, 
+                or collaboration opportunities? Feel free to reach out.
+            </p>
+
+            <div class="space-y-4 text-gray-500">
+                <p>
+                    📧 Email: 
+                    <span class="text-[#6852FF] font-semibold">
+                        kunalch1129@gmail.com
+                    </span>
+                </p>
+
+                <p>
+                    📍 Location:
+                    <span class="text-[#6852FF] font-semibold">
+                        Pune, India
+                    </span>
+                </p>
+
+                <p>
+                    💼 Role:
+                    <span class="text-[#6852FF] font-semibold">
+                        Cyber Security | Gen AI Engineer
+                    </span>
+                </p>
+            </div>
+        </div>
+
+        <!-- Right Side Contact Form -->
+        <div class="bg-[#1A1B2E] p-8 rounded-xl shadow-lg">
+
+            <form id="contact-form" onsubmit="sendMail(event)" class="space-y-5">
+
+                <!-- Name -->
+                <input 
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                    class="w-full p-3 rounded-lg bg-black text-gray-500 border border-gray-700 focus:outline-none focus:border-[#6852FF]"
+                >
+
+                <!-- Email -->
+                <input 
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                    class="w-full p-3 rounded-lg bg-black text-gray-500 border border-gray-700 focus:outline-none focus:border-[#6852FF]"
+                >
+
+                <!-- Message -->
+                <textarea 
+                    id="message"
+                    rows="5"
+                    placeholder="Your Message"
+                    required
+                    class="w-full p-3 rounded-lg bg-black text-gray-500 border border-gray-700 focus:outline-none focus:border-[#6852FF]"
+                ></textarea>
+
+                <!-- Button -->
+                <button 
+                    type="submit"
+                    class="w-full bg-[#6852FF] hover:bg-[#5a46d6] text-white py-3 rounded-lg font-semibold transition duration-300"
+                >
+                    Send Message
+                </button>
+
+            </form>
+        </div>
+    </div>
+</section>
+
+            <!-- Responsive Resume Download Section -->
+            <section id="resume" class="container mx-auto mt-10 p-6 text-center">
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-semibold mb-4 md:mb-8 text-[#6852FF]">Download My Resume</h2>
+                
+                <!-- Download Resume Button -->
+                <a href="Kunal Chavan Resume.pdf" download class="inline-block bg-[#6852FF] text-white font-semibold px-4 py-2 sm:px-6 sm:py-3 rounded-lg hover:bg-[#4f3cbc] transition text-sm sm:text-base md:text-lg">
+                    Download Resume
+                </a>
+            </section>
+
+            <!-- Footer Section -->
+        <footer class="bg-[#1A1B2E] mx-auto py-8 mt-20">
+            <div class="container mx-auto px-6">
+                <!-- Footer Top: Logo and Description -->
+                <div class="flex flex-col items-center text-center space-y-4 mb-6">
+                    <h3 class="text-2xl font-semibold text-[#6852FF]">My Portfolio</h3>
+                    <p class="text-gray-400 max-w-md">
+                        Showcasing my work, passion, and commitment to delivering impactful solutions.
+                    </p>
+                </div>
+
+                <!-- Social Media Icons -->
+                <div class="flex justify-center space-x-6 mb-6">
+                    <a href="https://www.linkedin.com/in/kunal-chavan-953b69317/" class="text-gray-400 hover:text-[#6852FF]" aria-label="LinkedIn" target="_blank">
+                        <i class="fab fa-linkedin fa-lg"></i>
+                    </a>
+                    <a href="https://github.com/MajorKunal" class="text-gray-400 hover:text-[#6852FF]" aria-label="GitHub" target="_blank">
+                        <i class="fab fa-github fa-lg"></i>
+                    </a>
+                    <a href="https://www.instagram.com/eh_kunal_/" class="text-gray-400 hover:text-[#6852FF]" aria-label="Instagram" target="_blank">
+                        <i class="fab fa-instagram fa-lg"></i>
+                    </a>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="flex justify-center space-x-6 text-gray-400 mb-6">
+                    <a href="#projects" class="hover:text-[#6852FF]">Projects</a>
+                    <a href="#contact" class="hover:text-[#6852FF]">Contact</a>
+                    <a href="#about" class="hover:text-[#6852FF]">About</a>
+                </div>
+
+                <!-- Footer Bottom: Copyright -->
+                <div class="text-center text-gray-500 text-sm">
+                    <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+            
+        
+
+
+
+    <!-- Cursor Glow Element
+    <div class="cursor-glow" id="cursorGlow"></div> -->
+
+    <!-- JavaScript for Cursor Glow Effect -->
+    <!-- <script>
+        const cursorGlow = document.getElementById('cursorGlow');
+
+        document.addEventListener('mousemove', (e) => {
+            // Set position of the cursor glow effect at the cursor's exact position
+            cursorGlow.style.left = `${e.clientX}px`;
+            cursorGlow.style.top = `${e.clientY}px`;
+        });
+    </script> -->
+
+
+    
+   
+    <script type="text/javascript">
+       (function(){
+    emailjs.init("25IB9jIGGN32xr5g5"); // Use only the public key string
+        })();
+        </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
